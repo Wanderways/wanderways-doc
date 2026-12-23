@@ -1,6 +1,6 @@
 # Wanderways-Doc
 
-> **Archived.** Wanderways continues in [Wanderways/wanderways](https://github.com/Wanderways/wanderways), a static site without an API: the maps and territories of this repository now live in `packages/geo-data` there, and the rules and decisions in its `docs/`. This repository is kept as history.
+> **Archived.** Wanderways continues in [Wanderways/wanderways](https://github.com/Wanderways/wanderways), a static site without an API: the rules, roadmap and statistics of 2023 from this repository are copied in its `docs/archive`, and the current documentation lives in its `docs/`. This repository is kept as history.
 
 ## Setting up
 
